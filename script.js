@@ -2,8 +2,8 @@ const questions = [
   { option1: "Be invisible", option2: "Fly" },
   { option1: "Live in space", option2: "Live underwater" },
   { option1: "Only eat pizza", option2: "Only eat burgers" },
-  { option1: "Have super strength", option2: "Have super speed" },
-  { option1: "Speak all languages", option2: "Play all instruments" }
+  { option1: "Have super strength but lose ability to swim", option2: "Have super speed" },
+  { option1: "Speak all languages but lose regional one", option2: "Play all instruments but lose ability to speak" }
 ];
 
 let currentIndex = 0;
